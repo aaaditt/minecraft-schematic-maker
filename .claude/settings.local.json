@@ -1,7 +1,38 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls \"C:\\\\Users\\\\aadit\\\\AppData\\\\Roaming\\\\.minecraft\")"
+      "Bash(ls \"C:\\\\Users\\\\aadit\\\\AppData\\\\Roaming\\\\.minecraft\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__computer",
+      "mcp__Claude_in_Chrome__browser_batch",
+      "mcp__Claude_in_Chrome__read_console_messages",
+      "mcp__Claude_in_Chrome__read_network_requests",
+      "Bash(curl -s -X POST http://localhost:3000/api/generate -F \"prompt=Build a 3x3x3 cube of stone blocks\" -F \"version=1.21.11\")",
+      "PowerShell(Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue })",
+      "PowerShell(Get-Process -Name \"node\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force -ErrorAction SilentlyContinue)",
+      "Bash(node -e \"const d=require\\('./src/data/blocks-1.21.11.json'\\); for\\(const b of ['spruce_planks','birch_planks','jungle_planks','acacia_planks','stripped_oak_log','stripped_spruce_log']\\) { const i=d.blocks[b]; console.log\\(b, i ? {hex:i.hex} : 'NOT FOUND'\\); }\")",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git push *)",
+      "WebSearch",
+      "WebFetch(domain:cs50.harvard.edu)",
+      "WebFetch(domain:angrybirds.fandom.com)",
+      "WebFetch(domain:www.gameleap.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:www.angrybirdsnest.com)",
+      "PowerShell(rojo --version 2>$null)",
+      "PowerShell(aftman --version 2>$null)",
+      "PowerShell(rokit --version 2>$null)",
+      "PowerShell(if \\(-not $?\\) { \"ROJO NOT FOUND\" })",
+      "PowerShell(Set-Location \"C:\\\\Aadit\\\\Personal\\\\code-ide\\\\Claude-Code\\\\angry-birds-go-roblox\"; .\\\\bin\\\\rojo.exe build -o build-test.rbxl && \\(Get-Item build-test.rbxl\\).Length && Remove-Item build-test.rbxl)",
+      "Bash(git checkout *)",
+      "Bash(git commit *)",
+      "Bash(gh pr *)"
     ]
   }
 }
