@@ -1,0 +1,148 @@
+<h2>Which app layout feels right?</h2>
+<p class="subtitle">This is the main workspace where you'll preview and edit your Minecraft builds</p>
+
+<div class="cards">
+  <!-- Option A: Studio Layout -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:0;overflow:hidden;">
+      <div style="background:#111;color:#ccc;font-family:monospace;font-size:11px;height:320px;position:relative;">
+        <!-- Top bar -->
+        <div style="background:#1a1a2e;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333;">
+          <div style="display:flex;gap:12px;align-items:center;">
+            <span style="color:#4ade80;font-weight:bold;">⛏ MC Blueprint</span>
+            <span style="color:#666;">|</span>
+            <span style="color:#888;font-size:10px;">Burj_Khalifa.png</span>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <span style="background:#2563eb;color:white;padding:2px 8px;border-radius:4px;font-size:10px;">Export .litematic</span>
+            <span style="background:#16a34a;color:white;padding:2px 8px;border-radius:4px;font-size:10px;">Layer View</span>
+          </div>
+        </div>
+        <!-- Main area -->
+        <div style="display:flex;height:calc(100% - 36px);">
+          <!-- Left toolbar -->
+          <div style="width:44px;background:#16162a;display:flex;flex-direction:column;align-items:center;padding-top:8px;gap:6px;border-right:1px solid #333;">
+            <div style="width:28px;height:28px;background:#2563eb;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;" title="Select">🔍</div>
+            <div style="width:28px;height:28px;background:#333;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;" title="Paint">🎨</div>
+            <div style="width:28px;height:28px;background:#333;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;" title="Eraser">🧹</div>
+            <div style="width:28px;height:28px;background:#333;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;" title="Resize">📐</div>
+            <div style="width:28px;height:28px;background:#333;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;" title="Fill">🪣</div>
+          </div>
+          <!-- 3D Viewport -->
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center, #1a1a3e 0%, #0a0a1a 100%);position:relative;">
+            <!-- Grid floor -->
+            <div style="position:absolute;bottom:40px;width:80%;height:40%;background:linear-gradient(transparent 49.5%, #333 49.5%, #333 50.5%, transparent 50.5%),linear-gradient(90deg, transparent 49.5%, #333 49.5%, #333 50.5%, transparent 50.5%);background-size:20px 20px;opacity:0.3;transform:perspective(400px) rotateX(60deg);"></div>
+            <!-- Building mockup -->
+            <div style="position:relative;z-index:1;">
+              <div style="width:12px;background:linear-gradient(to right, #94a3b8, #cbd5e1);height:140px;margin:0 auto;border-radius:2px 2px 0 0;"></div>
+              <div style="width:40px;background:linear-gradient(to right, #64748b, #94a3b8);height:80px;margin:0 auto;border-radius:2px 2px 0 0;"></div>
+              <div style="width:60px;background:linear-gradient(to right, #475569, #64748b);height:40px;margin:0 auto;"></div>
+            </div>
+            <!-- Axis indicator -->
+            <div style="position:absolute;bottom:8px;left:8px;font-size:9px;color:#666;">
+              <span style="color:#ef4444;">X</span> <span style="color:#22c55e;">Y</span> <span style="color:#3b82f6;">Z</span>
+            </div>
+            <!-- Layer slider -->
+            <div style="position:absolute;right:12px;top:12px;bottom:12px;width:24px;background:#1a1a2e;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:6px 0;">
+              <span style="font-size:8px;color:#888;">Y:256</span>
+              <div style="width:16px;height:16px;background:#2563eb;border-radius:50%;border:2px solid #60a5fa;"></div>
+              <span style="font-size:8px;color:#888;">Y:0</span>
+            </div>
+          </div>
+          <!-- Right panel -->
+          <div style="width:180px;background:#16162a;border-left:1px solid #333;padding:8px;overflow-y:auto;">
+            <div style="color:#888;font-size:9px;text-transform:uppercase;margin-bottom:6px;">Block Palette</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-bottom:12px;">
+              <div style="width:100%;aspect-ratio:1;background:#94a3b8;border-radius:2px;border:2px solid #60a5fa;" title="Iron Block"></div>
+              <div style="width:100%;aspect-ratio:1;background:#cbd5e1;border-radius:2px;" title="Quartz"></div>
+              <div style="width:100%;aspect-ratio:1;background:#64748b;border-radius:2px;" title="Stone"></div>
+              <div style="width:100%;aspect-ratio:1;background:#475569;border-radius:2px;" title="Deepslate"></div>
+              <div style="width:100%;aspect-ratio:1;background:#e2e8f0;border-radius:2px;" title="White Concrete"></div>
+              <div style="width:100%;aspect-ratio:1;background:#334155;border-radius:2px;" title="Blackstone"></div>
+              <div style="width:100%;aspect-ratio:1;background:#a8a29e;border-radius:2px;" title="Andesite"></div>
+              <div style="width:100%;aspect-ratio:1;background:#78716c;border-radius:2px;" title="Cobblestone"></div>
+            </div>
+            <div style="color:#888;font-size:9px;text-transform:uppercase;margin-bottom:6px;">Materials</div>
+            <div style="font-size:10px;color:#aaa;">
+              <div style="display:flex;justify-content:space-between;padding:2px 0;"><span>Iron Block</span><span>3,241</span></div>
+              <div style="display:flex;justify-content:space-between;padding:2px 0;"><span>Quartz Block</span><span>2,108</span></div>
+              <div style="display:flex;justify-content:space-between;padding:2px 0;"><span>White Concrete</span><span>1,892</span></div>
+              <div style="display:flex;justify-content:space-between;padding:2px 0;"><span>Stone Bricks</span><span>1,445</span></div>
+              <div style="display:flex;justify-content:space-between;padding:2px 0;color:#666;">+ 12 more blocks...</div>
+            </div>
+            <div style="color:#888;font-size:9px;text-transform:uppercase;margin-top:12px;margin-bottom:6px;">Build Info</div>
+            <div style="font-size:10px;color:#aaa;">
+              <div>Size: 24×180×24</div>
+              <div>Total: 18,432 blocks</div>
+              <div>Version: 1.21.11</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Studio Layout</h3>
+      <p>Full editing workspace. Left toolbar for tools, center 3D viewport with Y-level slider, right panel for block palette & materials. Like Blender/Photoshop but for Minecraft.</p>
+    </div>
+  </div>
+
+  <!-- Option B: Step-by-step Layout -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:0;overflow:hidden;">
+      <div style="background:#111;color:#ccc;font-family:monospace;font-size:11px;height:320px;position:relative;">
+        <!-- Top bar -->
+        <div style="background:#1a1a2e;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333;">
+          <span style="color:#4ade80;font-weight:bold;">⛏ MC Blueprint</span>
+          <div style="display:flex;gap:4px;">
+            <span style="background:#2563eb;color:white;padding:3px 12px;border-radius:4px;font-size:10px;">1. Upload</span>
+            <span style="background:#4338ca;color:white;padding:3px 12px;border-radius:4px;font-size:10px;">2. Preview</span>
+            <span style="background:#333;color:#888;padding:3px 12px;border-radius:4px;font-size:10px;">3. Edit</span>
+            <span style="background:#333;color:#888;padding:3px 12px;border-radius:4px;font-size:10px;">4. Export</span>
+          </div>
+        </div>
+        <!-- Step content -->
+        <div style="display:flex;height:calc(100% - 36px);">
+          <!-- Left: Reference image -->
+          <div style="width:45%;border-right:1px solid #333;display:flex;flex-direction:column;">
+            <div style="padding:6px 8px;color:#888;font-size:9px;text-transform:uppercase;border-bottom:1px solid #222;">Reference Images</div>
+            <div style="flex:1;display:flex;align-items:center;justify-content:center;background:#0a0a1a;padding:8px;">
+              <div style="width:90%;height:85%;background:linear-gradient(135deg, #1e293b 0%, #334155 30%, #475569 60%, #64748b 100%);border-radius:4px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;">
+                <div style="font-size:9px;color:#94a3b8;background:rgba(0,0,0,0.5);padding:2px 6px;border-radius:2px;">burj_khalifa_reference.png</div>
+              </div>
+            </div>
+          </div>
+          <!-- Right: 3D Preview -->
+          <div style="width:55%;display:flex;flex-direction:column;">
+            <div style="padding:6px 8px;color:#888;font-size:9px;text-transform:uppercase;border-bottom:1px solid #222;display:flex;justify-content:space-between;">
+              <span>Minecraft Preview</span>
+              <span style="color:#4ade80;">✓ Generated — 18,432 blocks</span>
+            </div>
+            <div style="flex:1;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center, #1a1a3e 0%, #0a0a1a 100%);position:relative;">
+              <div>
+                <div style="width:12px;background:linear-gradient(to right, #94a3b8, #cbd5e1);height:120px;margin:0 auto;border-radius:2px 2px 0 0;"></div>
+                <div style="width:36px;background:linear-gradient(to right, #64748b, #94a3b8);height:60px;margin:0 auto;border-radius:2px 2px 0 0;"></div>
+                <div style="width:50px;background:linear-gradient(to right, #475569, #64748b);height:30px;margin:0 auto;"></div>
+              </div>
+            </div>
+            <!-- Bottom controls -->
+            <div style="padding:8px;background:#16162a;border-top:1px solid #333;display:flex;gap:6px;">
+              <span style="background:#333;padding:3px 8px;border-radius:4px;font-size:9px;">Rotate</span>
+              <span style="background:#333;padding:3px 8px;border-radius:4px;font-size:9px;">Zoom</span>
+              <span style="background:#333;padding:3px 8px;border-radius:4px;font-size:9px;">Slice Y</span>
+              <span style="flex:1;"></span>
+              <span style="background:#16a34a;color:white;padding:3px 10px;border-radius:4px;font-size:9px;">Looks Good →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Wizard / Step Flow</h3>
+      <p>Guided 4-step process: Upload → Preview (side-by-side with reference) → Edit → Export. Simpler to use, walks you through the process. Reference image always visible for comparison.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:16px;">
+  <p class="subtitle">Both support the full workflow: upload images → AI generates voxel model → preview/edit in 3D → export to Litematica. The question is whether you want a <strong>freeform workspace</strong> (A) or a <strong>guided flow</strong> (B).</p>
+</div>
